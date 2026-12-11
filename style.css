@@ -1,0 +1,133 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #24344d;
+  background: #f5f8fc;
+}
+
+header {
+  background: #17365d;
+  color: white;
+  padding: 18px 7%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: #e5efff;
+}
+
+.hero h1 {
+  font-size: 42px;
+  color: #17365d;
+}
+
+.hero p {
+  color: #53657c;
+}
+
+.tombol, button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 7px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.konten {
+  max-width: 900px;
+  margin: auto;
+  padding: 45px 20px;
+}
+
+.konten h2 {
+  color: #17365d;
+}
+
+.kartu {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #00000010;
+}
+
+.pendaftaran {
+  background: white;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+button:hover, .tombol:hover {
+  background: #1746ad;
+}
+
+#notifikasi {
+  font-weight: bold;
+  color: green;
+}
+
+footer {
+  background: #17365d;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  .navbar a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .konten {
+    padding: 30px 18px;
+  }
+}

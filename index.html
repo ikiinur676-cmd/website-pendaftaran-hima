@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HIMA Informatika - Pendaftaran Anggota</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <h2>HIMA INFORMATIKA</h2>
+    <div>
+      <a href="#beranda">Beranda</a>
+      <a href="#profil">Profil</a>
+      <a href="#kegiatan">Kegiatan</a>
+      <a href="#daftar">Pendaftaran</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero" id="beranda">
+  <h1>Bersama Berkarya,<br> Bersama Berprestasi</h1>
+  <p>Wadah kreativitas, kolaborasi, dan pengembangan potensi mahasiswa.</p>
+  <a href="#daftar" class="tombol">Daftar Sekarang</a>
+</section>
+
+<section class="konten" id="profil">
+  <h2>Profil Organisasi</h2>
+  <p>HIMA Informatika adalah organisasi mahasiswa yang menjadi wadah
+  untuk mengembangkan kemampuan, kreativitas, kepemimpinan,
+  dan kerja sama antar mahasiswa.</p>
+
+  <h3>Tujuan Organisasi</h3>
+  <ul>
+    <li>Meningkatkan kemampuan mahasiswa.</li>
+    <li>Melatih kepemimpinan dan tanggung jawab.</li>
+    <li>Membangun hubungan antar mahasiswa.</li>
+  </ul>
+</section>
+
+<section class="konten kegiatan" id="kegiatan">
+  <h2>Kegiatan Organisasi</h2>
+  <div class="kartu">
+    <h3>Seminar Teknologi</h3>
+    <p>Menambah pengetahuan mengenai perkembangan teknologi.</p>
+  </div>
+  <div class="kartu">
+    <h3>Workshop</h3>
+    <p>Mengembangkan keterampilan melalui praktik langsung.</p>
+  </div>
+  <div class="kartu">
+    <h3>Pengabdian Masyarakat</h3>
+    <p>Berpartisipasi dalam kegiatan sosial di lingkungan masyarakat.</p>
+  </div>
+</section>
+
+<section class="konten pendaftaran" id="daftar">
+  <h2>Formulir Pendaftaran Anggota</h2>
+  <form id="formDaftar">
+    <label>Nama Lengkap</label>
+    <input type="text" id="nama" required>
+
+    <label>NIM</label>
+    <input type="text" id="nim" required>
+
+    <label>Email</label>
+    <input type="email" id="email" required>
+
+    <label>Program Studi</label>
+    <select id="prodi" required>
+      <option value="">Pilih Program Studi</option>
+      <option>Sistem Informasi</option>
+      <option>Teknik Informatika</option>
+      <option>Manajemen</option>
+      <option>Akuntansi</option>
+      <option>Lainnya</option>
+    </select>
+
+    <label>Alasan Bergabung</label>
+    <textarea id="alasan" required></textarea>
+
+    <button type="submit">Kirim Pendaftaran</button>
+  </form>
+
+  <p id="notifikasi" role="status"></p>
+</section>
+
+<footer>
+  <p>© 2026 HIMA Informatika | Organisasi Mahasiswa</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
